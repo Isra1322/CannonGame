@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cannon Game</string>
+    <string name="win">¡Ganaste!</string>
+    <string name="lose">¡Perdiste!</string>
+    <string name="reset_game">Reiniciar Juego</string>
+    <string name="time_remaining_format">Tiempo restante: %.1f segundos</string>
+    <string name="results_format">Disparos realizados: %1$d\nTiempo total: %2$.1f s</string>
+</resources>
